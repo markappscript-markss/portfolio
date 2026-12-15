@@ -26,9 +26,9 @@ const ARCHIVE_PROJECTS = [
     link: "https://sunyue.vercel.app",
   },
   {
-    id: "agent-productivity-saas",
+    id: "nexus-productivity-and-sla",
     index: "03",
-    title: "Agent Productivity SAAS",
+    title: "Nexus: Productivity and SLA",
     status: "Live",
     role: "Front and Backend",
     stack: "Next.js, Typescript, Python (AI Automation), Custom Agentic Skills",
