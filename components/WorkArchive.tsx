@@ -8,17 +8,8 @@ import TakeALookButton from "./TakeALookButton";
 
 const ARCHIVE_PROJECTS = [
   {
-    id: "portfolio-v2",
-    index: "01",
-    title: "Portfolio V2",
-    status: "Deployment Paused",
-    role: "Front and Backend",
-    stack: "Barba.js, GSAP",
-    link: "https://v2.markappscript.dev",
-  },
-  {
     id: "sunyue-blooms-and-designs",
-    index: "02",
+    index: "01",
     title: "SunYue Blooms and Designs",
     status: "In-development",
     role: "Front and Backend",
@@ -27,12 +18,21 @@ const ARCHIVE_PROJECTS = [
   },
   {
     id: "nexus-productivity-and-sla",
-    index: "03",
+    index: "02",
     title: "Nexus: Productivity and SLA",
-    status: "Live",
+    status: "Live Demo",
     role: "Front and Backend",
     stack: "Next.js, Typescript, Python (AI Automation), Custom Agentic Skills",
     link: "https://productivity-ad-demo.vercel.app/",
+  },
+  {
+    id: "workforce-pulse",
+    index: "03",
+    title: "Workforce Pulse",
+    status: "Live Demo",
+    role: "Front and Backend",
+    stack: "Next.js, TypeScript, Tailwind CSS, Turso (libSQL), REST API",
+    link: "https://wfm-pulse-demo.vercel.app/",
   },
 ];
 
