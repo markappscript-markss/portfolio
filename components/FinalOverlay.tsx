@@ -324,8 +324,11 @@ export default function FinalOverlay({
                   <span className="transition-colors duration-200 hover:text-[#ff2222] cursor-default">
                     PH,
                   </span>
-                  <span className="transition-colors duration-200 hover:text-[#ff2222] cursor-default">
-                    2026
+                  <span
+                    suppressHydrationWarning
+                    className="transition-colors duration-200 hover:text-[#ff2222] cursor-default"
+                  >
+                    {new Date().getFullYear()}
                   </span>
                 </div>
               </div>
@@ -364,7 +367,9 @@ export default function FinalOverlay({
                 </div>
 
                 <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs text-white/50 text-center">
-                  <span>© 2026 Mark Poticar. All rights reserved.</span>
+                  <span suppressHydrationWarning>
+                    © {new Date().getFullYear()} Mark Poticar. All rights reserved.
+                  </span>
                   <span className="text-white/30">|</span>
                   <button
                     type="button"
